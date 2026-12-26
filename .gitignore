@@ -18,6 +18,12 @@
 # Dependencies and generated files
 node_modules/
 **/node_modules/
+venv/
+.venv/
+**/venv/
+**/.venv/
+.pytest_cache/
+**/.pytest_cache/
 dist/
 **/dist/
 build/
